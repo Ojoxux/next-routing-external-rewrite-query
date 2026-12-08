@@ -1,0 +1,11 @@
+{
+   "name": "next-routing-external-rewrite-query",
+   "private": true,
+   "type": "module",
+   "scripts": {
+      "repro": "node repro.mjs"
+   },
+   "dependencies": {
+      "@next/routing": "16.6.0-canary.9"
+   }
+}
